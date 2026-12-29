@@ -162,6 +162,7 @@ dio-agent-sec/
 ├── skills/                  Uma pasta por skill, cada uma com o seu SKILL.md
 ├── tests/                   Testes do login de laboratório
 └── docs/
+    ├── evidencias/          Prints do agente em uso
     ├── glossary.md          Glossário de termos
     └── youcom-mcp.md        Como conectar a busca do You.com
 ```
