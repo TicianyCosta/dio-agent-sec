@@ -34,6 +34,10 @@ Tenho um servidor Ubuntu de laboratório exposto na internet. O que devo fazer?
 
 O agente deve perguntar o contexto antes de sugerir comandos. Para rodar os testes do login, use `python -m unittest discover -s tests`.
 
+**Exemplo de uso:** no Hermes, o agente orienta a segurança de um projeto web em cada etapa e termina perguntando se haverá login, pagamentos ou dados de clientes, para ajustar a proteção ao contexto.
+
+![Terminal do VS Code com o Hermes rodando o agente: orientações de segurança para antes, durante e depois do desenvolvimento e, no final, uma pergunta de contexto sobre o projeto](docs/evidencias/hermes-seguranca-web.png)
+
 > Use as skills só em código e sistemas seus, de laboratório ou com autorização do dono.
 
 ---
